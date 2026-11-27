@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inglés para el DOT — Practica la inspección antes de que te paren</title>
+<meta name="description" content="Desde junio de 2025, no responder en inglés en la inspección del DOT te deja fuera de servicio. Practica las preguntas reales del oficial, en español, desde tu camión.">
+<style>
+:root{--bg:#14171B;--surface:#1D2126;--surface2:#242930;--text:#F2F3F5;--muted:#A7ADB5;--amber:#F5A524;--amber-dark:#B97A0A;--ok:#3ECF6E;--radius:16px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.55}
+img{max-width:100%}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{padding:22px 0 6px;text-align:center}
+header img.wordmark{width:min(340px,80vw);border-radius:14px}
+.hero{position:relative;margin-top:18px;border-radius:22px;overflow:hidden;background:#000}
+.hero img.bg{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:.45}
+.hero .inner{position:relative;padding:56px 28px 48px;text-align:center;background:linear-gradient(180deg,rgba(20,23,27,.25),rgba(20,23,27,.88))}
+h1{font-size:clamp(1.7rem,4.6vw,2.7rem);line-height:1.18;font-weight:800}
+h1 .amber{color:var(--amber)}
+.hero p.sub{margin:18px auto 0;max-width:640px;color:#E7EAEE;font-size:clamp(1rem,2.4vw,1.15rem)}
+.cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:15px 26px;border-radius:999px;font-weight:700;font-size:1.02rem;text-decoration:none;border:none;cursor:pointer}
+.btn-amber{background:var(--amber);color:#14171B}
+.btn-amber:hover{background:#ffb63e}
+.btn-ghost{background:rgba(255,255,255,.08);color:var(--text);border:1px solid rgba(255,255,255,.25)}
+.btn-wa{background:#22b358;color:#fff}
+.small{font-size:.86rem;color:var(--muted)}
+section{padding:52px 0 8px}
+h2{font-size:clamp(1.35rem,3.4vw,1.9rem);font-weight:800;line-height:1.25}
+h2 .amber{color:var(--amber)}
+.lead{color:var(--muted);margin-top:10px;max-width:680px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:24px}
+.fact{background:var(--surface);border:1px solid #2b3038;border-radius:var(--radius);padding:20px}
+.fact b{display:block;font-size:1.5rem;color:var(--amber)}
+.fact span{color:var(--muted);font-size:.95rem}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:24px}
+.qcard{background:var(--surface);border:1px solid #2b3038;border-radius:var(--radius);padding:20px;cursor:pointer;text-align:left;width:100%;color:var(--text);font:inherit}
+.qcard .q{font-weight:700;font-size:1.05rem}
+.qcard .hint{color:var(--amber);font-size:.85rem;margin-top:8px;display:block}
+.qcard .a{display:none;margin-top:12px;border-top:1px solid #2b3038;padding-top:12px}
+.qcard.open .a{display:block}
+.qcard .a .model{color:var(--ok);font-weight:600}
+.qcard .a .es{color:var(--muted);font-size:.93rem;margin-top:6px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:24px}
+.feature{background:var(--surface);border:1px solid #2b3038;border-radius:var(--radius);padding:22px}
+.feature h3{font-size:1.05rem;margin-bottom:8px}
+.feature p{color:var(--muted);font-size:.95rem}
+.teacher{display:grid;grid-template-columns:1fr;gap:22px;margin-top:24px;align-items:center}
+@media(min-width:760px){.teacher{grid-template-columns:340px 1fr}}
+.teacher img{border-radius:var(--radius);width:100%;object-fit:cover}
+.price{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:24px}
+.plan{background:var(--surface);border:1px solid #2b3038;border-radius:var(--radius);padding:26px;text-align:center}
+.plan.star{border-color:var(--amber)}
+.plan .amount{font-size:2rem;font-weight:800;margin:8px 0 2px}
+.plan .per{color:var(--muted)}
+.plan ul{list-style:none;margin:16px 0;color:var(--muted);font-size:.95rem}
+.plan ul li{margin:6px 0}
+.formbox{background:var(--surface);border:1px solid var(--amber-dark);border-radius:22px;padding:30px 26px;margin-top:26px}
+.formbox h2{text-align:center}
+.formbox .lead{margin-left:auto;margin-right:auto;text-align:center}
+form{max-width:520px;margin:22px auto 0;display:grid;gap:12px}
+input{padding:15px 16px;border-radius:12px;border:1px solid #343a43;background:var(--surface2);color:var(--text);font-size:1rem;width:100%}
+input::placeholder{color:#7d838d}
+.faq{margin-top:22px;display:grid;gap:12px}
+.faq details{background:var(--surface);border:1px solid #2b3038;border-radius:var(--radius);padding:18px 20px}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin-top:8px;font-size:.95rem}
+footer{margin-top:60px;border-top:1px solid #2b3038;padding:28px 0 40px;color:var(--muted);font-size:.9rem}
+footer a{color:var(--muted)}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap;margin-top:8px}
+#gracias{display:none;text-align:center;padding:14px 0 4px}
+#gracias .big{font-size:1.3rem;font-weight:800;color:var(--ok)}
+.err{color:#ff7a7a;font-size:.9rem;display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <img class="wordmark" src="assets/logo-wordmark-dark.png" alt="Inglés para el DOT">
+</header>
+<div class="hero">
+  <img class="bg" src="assets/hero-truck-dusk.jpg" alt="">
+  <div class="inner">
+    <h1>Te paran en la báscula. El oficial te habla en inglés.<br><span class="amber">¿Sabes responder?</span></h1>
+    <p class="sub">Desde el 25 de junio de 2025, no poder responder en la inspección del DOT ya no es un mal momento: es quedar <strong>FUERA DE SERVICIO</strong>. Practica las preguntas reales del oficial, en español, desde tu camión.</p>
+    <div class="cta-row">
+      <a class="btn btn-amber" href="#prueba">Haz la prueba gratis</a>
+      <a class="btn btn-ghost" href="#aviso">Avísame al lanzamiento</a>
+    </div>
+    <p class="small" style="margin-top:14px">Sin cuenta. Sin tarjeta. La primera práctica es gratis.</p>
+  </div>
+</div>
+<section>
+  <h2>Esto ya le está pasando a <span class="amber">miles de choferes</span></h2>
+  <div class="facts">
+    <div class="fact"><b>19,045</b><span>choferes puestos fuera de servicio por el inglés entre junio de 2025 y marzo de 2026 (datos FMCSA).</span></div>
+    <div class="fact"><b>7 + 4</b><span>La inspección real: unas 7 preguntas de entrevista y 4 señales que debes explicar. Si fallas una parte, no sigues.</span></div>
+    <div class="fact"><b>$0</b><span>Lo que cuesta practicar antes: la app trae el primer simulacro completo gratis, sin cuenta y sin tarjeta.</span></div>
+  </div>
+</section>
+<section id="prueba">
+  <h2>La prueba: <span class="amber">las 5 preguntas que te hacen primero</span></h2>
+  <p class="lead">Son las preguntas de filtro de toda inspección. Toca cada una y mira la respuesta modelo. La pregunta real es otra: <strong>¿podrías decirla en voz alta, sin mirar?</strong></p>
+  <div class="qgrid">
+    <button class="qcard" type="button"><span class="q">“Where are you coming from?”</span><span class="hint">Toca para ver la respuesta modelo</span><span class="a"><span class="model">“I'm coming from Houston, Texas.”</span><span class="es">De dónde vienes: se responde con TU ciudad de origen real. En la app la practicas con los datos de tu viaje.</span></span></button>
+    <button class="qcard" type="button"><span class="q">“Where are you going to?”</span><span class="hint">Toca para ver la respuesta modelo</span><span class="a"><span class="model">“I'm going to Atlanta, Georgia.”</span><span class="es">Para dónde vas: tu destino real, corto y seguro. Sin discursos.</span></span></button>
+    <button class="qcard" type="button"><span class="q">“What company do you work for?”</span><span class="hint">Toca para ver la respuesta modelo</span><span class="a"><span class="model">“I work for [tu compañía].”</span><span class="es">Para quién manejas: el nombre de tu empresa, tal como está en tus papeles.</span></span></button>
+    <button class="qcard" type="button"><span class="q">“Can I get your CDL?”</span><span class="hint">Toca para ver la respuesta modelo</span><span class="a"><span class="model">“Yes, sir. Here it is.”</span><span class="es">Te pide tu licencia: se entrega y se confirma corto. Nada de explicaciones largas.</span></span></button>
+    <button class="qcard" type="button"><span class="q">“What are you hauling?”</span><span class="hint">Toca para ver la respuesta modelo</span><span class="a"><span class="model">“I'm hauling auto parts.”</span><span class="es">Qué llevas en el tráiler: tu carga real, como dice tu bill of lading.</span></span></button>
+  </div>
+  <p class="lead" style="margin-top:18px">Si alguna te trabó, no eres el único — para eso existe la app. <a href="#aviso" style="color:var(--amber);font-weight:700">Entra a la lista de lanzamiento</a> y practica desde el día uno.</p>
+</section>
+<section>
+  <h2>Todo lo que trae <span class="amber">la app</span></h2>
+  <div class="features">
+    <div class="feature"><h3>🎧 Las preguntas del oficial, con audio real</h3><p>Escucha cómo suena un oficial de verdad y practica tu respuesta en voz alta, con tus datos reales de viaje.</p></div>
+    <div class="feature"><h3>🛑 Las 40 señales que te pueden pedir</h3><p>Con su significado explicado en español claro — no solo el nombre, qué tienes que hacer cuando la ves.</p></div>
+    <div class="feature"><h3>📋 Simulacro completo de inspección</h3><p>Documentos, preguntas, señales y datos del viaje, igual que en la carretera. Calificado respuesta por respuesta.</p></div>
+    <div class="feature"><h3>📊 Tu puntaje de preparación</h3><p>La app te dice en qué habilidad estás flojo — escuchar, señales, órdenes, números o hablar — y te pone a practicar justo eso.</p></div>
+    <div class="feature"><h3>🗣️ 156 escenarios de la vida real</h3><p>Despacho, carga y descarga, báscula, combustible, emergencias, taller, papeles y más — las conversaciones de todos los días.</p></div>
+    <div class="feature"><h3>📶 100% en español y sin conexión</h3><p>Practica en la cabina, en la fila de la báscula, donde sea. Tus datos viven solo en tu teléfono.</p></div>
+  </div>
+</section>
+<section>
+  <div class="teacher">
+    <img src="assets/teacher-mariana.jpg" alt="Mariana, tu profesora">
+    <div>
+      <h2>Tu profesora: <span class="amber">Mariana</span></h2>
+      <p class="lead">Cada sección abre con un video de Mariana que te explica qué vas a practicar y cómo te ayuda en la carretera — completo, sin cortes. Después practicas tú, en voz alta, hasta que salga solo.</p>
+      <p class="lead" style="margin-top:10px"><strong style="color:var(--text)">Hecho por un camionero, para camioneros.</strong></p>
+    </div>
+  </div>
+</section>
+<section>
+  <h2>Precio honesto. <span class="amber">Sin sorpresas.</span></h2>
+  <p class="lead">Un solo precio claro. Sin «semanas gratis» que se convierten en cobros, sin cargos escondidos. Cancela cuando quieras, desde la misma app.</p>
+  <div class="price">
+    <div class="plan star">
+      <div>Mensual</div>
+      <div class="amount">$9.99</div>
+      <div class="per">al mes, al lanzamiento</div>
+      <ul><li>Todo el contenido Pro</li><li>Simulacros ilimitados</li><li>Puntaje por habilidad</li></ul>
+    </div>
+    <div class="plan">
+      <div>De por vida</div>
+      <div class="amount">$49</div>
+      <div class="per">un solo pago, para siempre</div>
+      <ul><li>Todo el contenido Pro</li><li>Sin mensualidades</li><li>Ningún competidor lo ofrece</li></ul>
+    </div>
+    <div class="plan">
+      <div>Gratis</div>
+      <div class="amount">$0</div>
+      <div class="per">para empezar hoy</div>
+      <ul><li>El primer simulacro completo</li><li>Sin cuenta y sin tarjeta</li><li>5 preguntas y 10 señales de práctica</li></ul>
+    </div>
+  </div>
+</section>
+<section id="aviso">
+  <div class="formbox">
+    <h2>Entra a la <span class="amber">lista de lanzamiento</span></h2>
+    <p class="lead">La app está en su revisión final. Déjanos tu correo y te avisamos el día que salga, con el precio de lanzamiento asegurado: <strong style="color:var(--text)">$9.99/mes o $49 de por vida</strong>.</p>
+    <form id="leadForm">
+      <input type="text" name="name" placeholder="Tu nombre" autocomplete="name">
+      <input type="email" name="email" placeholder="Tu correo electrónico" required autocomplete="email">
+      <input type="tel" name="whatsapp" placeholder="Tu WhatsApp (opcional)" autocomplete="tel">
+      <input type="hidden" name="_subject" value="Nuevo interesado — Inglés para el DOT (landing)">
+      <button class="btn btn-amber" type="submit">Quiero que me avisen</button>
+      <p class="err" id="formErr">Algo falló al enviar. Escríbenos por WhatsApp y te anotamos a mano.</p>
+      <p class="small" style="text-align:center">Cero spam. Solo el aviso de lanzamiento y material útil para choferes.</p>
+    </form>
+    <div id="gracias">
+      <p class="big">✅ ¡Ya estás en la lista!</p>
+      <p class="lead" style="margin:10px auto 0">Te avisamos en cuanto la app esté disponible. Mientras tanto, si quieres, salúdanos por WhatsApp y te mandamos material de práctica gratis.</p>
+      <div class="cta-row"><a class="btn btn-wa" href="https://wa.me/17374260576?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20Ingl%C3%A9s%20para%20el%20DOT" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+<section>
+  <h2>Preguntas <span class="amber">frecuentes</span></h2>
+  <div class="faq">
+    <details><summary>¿Esto es para el examen del CDL?</summary><p>No. Es para la inspección del DOT en la carretera: responder al oficial en inglés y explicar las señales. Es el requisito de inglés (ELP) que desde junio de 2025 deja fuera de servicio a quien no lo pasa.</p></details>
+    <details><summary>¿Necesito internet para practicar?</summary><p>No. Todo el contenido vive en tu teléfono: audios, videos y ejercicios funcionan sin conexión, en la cabina o en la fila de la báscula.</p></details>
+    <details><summary>¿Cuándo sale la app?</summary><p>Está en revisión final. Quien esté en la lista de lanzamiento se entera el primer día y asegura el precio inicial antes de que suba.</p></details>
+    <details><summary>¿Y si no me sirve? ¿Puedo cancelar?</summary><p>Sí. La suscripción se cancela en cualquier momento desde tu iPhone, sin llamadas ni trampas. El pago de por vida es un solo pago, sin renovaciones.</p></details>
+    <details><summary>¿Mis datos están seguros?</summary><p>Tus datos de viaje viven solo en tu teléfono; no se suben a ningún servidor. Lee la <a href="privacidad.html">política de privacidad</a>.</p></details>
+  </div>
+</section>
+<footer>
+  <div><strong style="color:var(--text)">Inglés para el DOT</strong> — Somon Holding</div>
+  <div class="foot-links">
+    <a href="privacidad.html">Privacidad</a>
+    <a href="soporte.html">Soporte</a>
+    <a href="mailto:somonholding@gmail.com">somonholding@gmail.com</a>
+    <a href="https://wa.me/17374260576" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <p style="margin-top:12px">Hecho por un camionero, para camioneros.</p>
+</footer>
+</div>
+<script>
+document.querySelectorAll('.qcard').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('open')})});
+document.getElementById('leadForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=e.target, btn=f.querySelector('button[type=submit]');
+  btn.disabled=true; btn.textContent='Enviando…';
+  var data=new FormData(f);
+  fetch('https://formsubmit.co/ajax/somonholding@gmail.com',{method:'POST',body:data,headers:{'Accept':'application/json'}})
+  .then(function(r){ if(!r.ok) throw new Error('bad'); f.style.display='none'; document.getElementById('gracias').style.display='block'; })
+  .catch(function(){ btn.disabled=false; btn.textContent='Quiero que me avisen'; document.getElementById('formErr').style.display='block'; });
+});
+</script>
+</body>
+</html>
